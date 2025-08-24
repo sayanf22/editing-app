@@ -1,0 +1,54 @@
+com.videoeditor.alightmotion.app-jetified-foundation-layout-release-0 C:\Users\admin\.gradle\caches\transforms-3\0a1d8abc33c284018fb59a21f7bc1da1\transformed\jetified-foundation-layout-release\res
+com.videoeditor.alightmotion.app-jetified-ui-tooling-preview-release-1 C:\Users\admin\.gradle\caches\transforms-3\151b8c9a1cbc3babefb6c8797b14d05e\transformed\jetified-ui-tooling-preview-release\res
+com.videoeditor.alightmotion.app-jetified-annotation-experimental-1.3.0-2 C:\Users\admin\.gradle\caches\transforms-3\16bebe15ca494483bc13aaade0bdd95b\transformed\jetified-annotation-experimental-1.3.0\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-process-2.7.0-3 C:\Users\admin\.gradle\caches\transforms-3\1839fec4905947922840f466b3599176\transformed\jetified-lifecycle-process-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-foundation-release-4 C:\Users\admin\.gradle\caches\transforms-3\21c534bae101b817f74044ab9c65711a\transformed\jetified-foundation-release\res
+com.videoeditor.alightmotion.app-jetified-startup-runtime-1.1.1-5 C:\Users\admin\.gradle\caches\transforms-3\2313ce3c8efc240453447cce10d9f7ad\transformed\jetified-startup-runtime-1.1.1\res
+com.videoeditor.alightmotion.app-jetified-activity-ktx-1.8.1-6 C:\Users\admin\.gradle\caches\transforms-3\3078c1c60e237c1f8446e9a81d6c3489\transformed\jetified-activity-ktx-1.8.1\res
+com.videoeditor.alightmotion.app-jetified-material-icons-core-release-7 C:\Users\admin\.gradle\caches\transforms-3\329cc9cdfba509a8763e66ce3b561196\transformed\jetified-material-icons-core-release\res
+com.videoeditor.alightmotion.app-jetified-animation-core-release-8 C:\Users\admin\.gradle\caches\transforms-3\33075adb45056dba58925a2aeb42548d\transformed\jetified-animation-core-release\res
+com.videoeditor.alightmotion.app-core-1.12.0-9 C:\Users\admin\.gradle\caches\transforms-3\3393df4a0cc8c6224d6809d26c6e3f27\transformed\core-1.12.0\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-viewmodel-ktx-2.7.0-10 C:\Users\admin\.gradle\caches\transforms-3\39afa55afd937991b505b0719df6361a\transformed\jetified-lifecycle-viewmodel-ktx-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-ui-test-manifest-1.5.4-11 C:\Users\admin\.gradle\caches\transforms-3\40f6d6e9c665d9278d12b37a91d58db8\transformed\jetified-ui-test-manifest-1.5.4\res
+com.videoeditor.alightmotion.app-jetified-activity-compose-1.8.1-12 C:\Users\admin\.gradle\caches\transforms-3\49dfc2c1e8b4ee382a4b8227aaf27bdc\transformed\jetified-activity-compose-1.8.1\res
+com.videoeditor.alightmotion.app-jetified-ui-graphics-release-13 C:\Users\admin\.gradle\caches\transforms-3\58248166504e50d62153da553832711b\transformed\jetified-ui-graphics-release\res
+com.videoeditor.alightmotion.app-jetified-savedstate-ktx-1.2.1-14 C:\Users\admin\.gradle\caches\transforms-3\58665a4c8e94bb6d217b373b95ff2866\transformed\jetified-savedstate-ktx-1.2.1\res
+com.videoeditor.alightmotion.app-jetified-emoji2-1.4.0-15 C:\Users\admin\.gradle\caches\transforms-3\5e0b6f39e4c0b7a0f3cd64c50393f5ed\transformed\jetified-emoji2-1.4.0\res
+com.videoeditor.alightmotion.app-lifecycle-runtime-2.7.0-16 C:\Users\admin\.gradle\caches\transforms-3\64bf0cb788b32bee56ed030d84b6b721\transformed\lifecycle-runtime-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-viewmodel-savedstate-2.7.0-17 C:\Users\admin\.gradle\caches\transforms-3\67950ff0d847ed4b295916fa494513fc\transformed\jetified-lifecycle-viewmodel-savedstate-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-ui-text-release-18 C:\Users\admin\.gradle\caches\transforms-3\6a60be244a02f85f693d8dcb768b48c0\transformed\jetified-ui-text-release\res
+com.videoeditor.alightmotion.app-jetified-profileinstaller-1.3.1-19 C:\Users\admin\.gradle\caches\transforms-3\72028320ccdbeec04830af26e23916a4\transformed\jetified-profileinstaller-1.3.1\res
+com.videoeditor.alightmotion.app-jetified-ui-geometry-release-20 C:\Users\admin\.gradle\caches\transforms-3\73906394a27b60c88deaece7ab6dcf19\transformed\jetified-ui-geometry-release\res
+com.videoeditor.alightmotion.app-jetified-runtime-saveable-release-21 C:\Users\admin\.gradle\caches\transforms-3\7b9133a8367906fea6e5bb3add888090\transformed\jetified-runtime-saveable-release\res
+com.videoeditor.alightmotion.app-jetified-customview-poolingcontainer-1.0.0-22 C:\Users\admin\.gradle\caches\transforms-3\8ea63f8794e831440b711d4b22e1bdf7\transformed\jetified-customview-poolingcontainer-1.0.0\res
+com.videoeditor.alightmotion.app-jetified-runtime-release-23 C:\Users\admin\.gradle\caches\transforms-3\8f58b5f3f02b987c09c57abb65922b38\transformed\jetified-runtime-release\res
+com.videoeditor.alightmotion.app-jetified-ui-unit-release-24 C:\Users\admin\.gradle\caches\transforms-3\900d69f21f9ac3d53532190fc621de3a\transformed\jetified-ui-unit-release\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-livedata-core-ktx-2.7.0-25 C:\Users\admin\.gradle\caches\transforms-3\9a6eea4c05ac7ccb49e558c777dcf6ac\transformed\jetified-lifecycle-livedata-core-ktx-2.7.0\res
+com.videoeditor.alightmotion.app-lifecycle-livedata-2.7.0-26 C:\Users\admin\.gradle\caches\transforms-3\9d9854b1e59e7155f8f023dab150088f\transformed\lifecycle-livedata-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-animation-release-27 C:\Users\admin\.gradle\caches\transforms-3\a03ab448a777ca7061565ba8075ecea7\transformed\jetified-animation-release\res
+com.videoeditor.alightmotion.app-lifecycle-viewmodel-2.7.0-28 C:\Users\admin\.gradle\caches\transforms-3\a1f88c9974d688febe91d382710b3028\transformed\lifecycle-viewmodel-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-ui-util-release-29 C:\Users\admin\.gradle\caches\transforms-3\a567d68147afeb87cfe9dd408b97ecec\transformed\jetified-ui-util-release\res
+com.videoeditor.alightmotion.app-lifecycle-livedata-core-2.7.0-30 C:\Users\admin\.gradle\caches\transforms-3\a5a95fdb3cd3c5a2478566f759ef89b9\transformed\lifecycle-livedata-core-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-material3-1.1.2-31 C:\Users\admin\.gradle\caches\transforms-3\afbcb73eab8b8140a78ed85074d6571e\transformed\jetified-material3-1.1.2\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-viewmodel-compose-2.7.0-32 C:\Users\admin\.gradle\caches\transforms-3\ba495ba9fbbfe9da5b6287bc7712d556\transformed\jetified-lifecycle-viewmodel-compose-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-material-release-33 C:\Users\admin\.gradle\caches\transforms-3\bb6daa60707a9052712228a03faee6d9\transformed\jetified-material-release\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-livedata-ktx-2.7.0-34 C:\Users\admin\.gradle\caches\transforms-3\c14a13632f14a4e4e3b64ec5422d6f19\transformed\jetified-lifecycle-livedata-ktx-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-ui-tooling-release-35 C:\Users\admin\.gradle\caches\transforms-3\c2d712211f445d218a79d05df6cc9c14\transformed\jetified-ui-tooling-release\res
+com.videoeditor.alightmotion.app-jetified-material-icons-extended-release-36 C:\Users\admin\.gradle\caches\transforms-3\c4931d302f1208e865997abb43c4f167\transformed\jetified-material-icons-extended-release\res
+com.videoeditor.alightmotion.app-jetified-savedstate-1.2.1-37 C:\Users\admin\.gradle\caches\transforms-3\d90ba1ed041df422728c38adafcb9f9d\transformed\jetified-savedstate-1.2.1\res
+com.videoeditor.alightmotion.app-jetified-appcompat-resources-1.6.1-38 C:\Users\admin\.gradle\caches\transforms-3\d9711caf7af2d50d7756e1585bcd57a1\transformed\jetified-appcompat-resources-1.6.1\res
+com.videoeditor.alightmotion.app-jetified-lifecycle-runtime-ktx-2.7.0-39 C:\Users\admin\.gradle\caches\transforms-3\ebe908cfb892644b8f84db4a44f29050\transformed\jetified-lifecycle-runtime-ktx-2.7.0\res
+com.videoeditor.alightmotion.app-jetified-core-ktx-1.12.0-40 C:\Users\admin\.gradle\caches\transforms-3\ec621f61c2bddec7582195dd3fa18751\transformed\jetified-core-ktx-1.12.0\res
+com.videoeditor.alightmotion.app-jetified-coil-base-2.4.0-41 C:\Users\admin\.gradle\caches\transforms-3\eea6d37605166df56827bc29416d70ec\transformed\jetified-coil-base-2.4.0\res
+com.videoeditor.alightmotion.app-core-runtime-2.2.0-42 C:\Users\admin\.gradle\caches\transforms-3\eed4a8a3c67bab4a94972810ee54d105\transformed\core-runtime-2.2.0\res
+com.videoeditor.alightmotion.app-jetified-ui-tooling-data-release-43 C:\Users\admin\.gradle\caches\transforms-3\ef734f3c4525471609855585ef009f9d\transformed\jetified-ui-tooling-data-release\res
+com.videoeditor.alightmotion.app-jetified-ui-release-44 C:\Users\admin\.gradle\caches\transforms-3\f3884ed1e1927ec7f265b595a9c7cc6a\transformed\jetified-ui-release\res
+com.videoeditor.alightmotion.app-jetified-material-ripple-release-45 C:\Users\admin\.gradle\caches\transforms-3\fd6eabc534fc54f9b6bf07b2eaa1c141\transformed\jetified-material-ripple-release\res
+com.videoeditor.alightmotion.app-jetified-activity-1.8.1-46 C:\Users\admin\.gradle\caches\transforms-3\fe03851e2c1a6a7476acd8a59d0a2a06\transformed\jetified-activity-1.8.1\res
+com.videoeditor.alightmotion.app-pngs-47 D:\Projects with IDE\Video_Editing_softwear\app\build\generated\res\pngs\debug
+com.videoeditor.alightmotion.app-resValues-48 D:\Projects with IDE\Video_Editing_softwear\app\build\generated\res\resValues\debug
+com.videoeditor.alightmotion.app-packageDebugResources-49 D:\Projects with IDE\Video_Editing_softwear\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.videoeditor.alightmotion.app-packageDebugResources-50 D:\Projects with IDE\Video_Editing_softwear\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.videoeditor.alightmotion.app-merged_res-51 D:\Projects with IDE\Video_Editing_softwear\app\build\intermediates\merged_res\debug
+com.videoeditor.alightmotion.app-debug-52 D:\Projects with IDE\Video_Editing_softwear\app\src\debug\res
+com.videoeditor.alightmotion.app-main-53 D:\Projects with IDE\Video_Editing_softwear\app\src\main\res

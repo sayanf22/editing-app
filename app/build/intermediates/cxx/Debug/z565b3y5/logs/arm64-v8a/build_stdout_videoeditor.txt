@@ -1,0 +1,2 @@
+ninja: Entering directory `D:\Projects with IDE\Video_Editing_softwear\app\.cxx\Debug\z565b3y5\arm64-v8a'
+ninja: no work to do.

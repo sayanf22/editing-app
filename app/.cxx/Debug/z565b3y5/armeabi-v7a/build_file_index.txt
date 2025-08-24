@@ -1,0 +1,1 @@
+D:\Projects with IDE\Video_Editing_softwear\app\src\main\cpp\CMakeLists.txt

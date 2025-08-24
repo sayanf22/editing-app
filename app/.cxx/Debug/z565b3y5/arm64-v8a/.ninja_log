@@ -1,0 +1,10 @@
+# ninja log v5
+40	194	7777308656596579	CMakeFiles/videoeditor.dir/FFmpegDecoder.cpp.o	a842cccd1b2ef8f8
+1	653	7777308661204268	CMakeFiles/videoeditor.dir/native-lib.cpp.o	8f67383b9e538fed
+10	120	7777318026647198	CMakeFiles/videoeditor.dir/OpenGLRenderer.cpp.o	21ee0cc3e1cd344d
+23	206	7777318370338045	CMakeFiles/videoeditor.dir/OpenGLRenderer.cpp.o	21ee0cc3e1cd344d
+5	1121	7777318379374614	CMakeFiles/videoeditor.dir/VideoEngine.cpp.o	30f85fc726bc2239
+1121	2118	7777318389070838	D:/Projects with IDE/Video_Editing_softwear/app/build/intermediates/cxx/Debug/z565b3y5/obj/arm64-v8a/libvideoeditor.so	e88699c2806bed56
+30	281	7777326755210621	CMakeFiles/videoeditor.dir/OpenGLRenderer.cpp.o	21ee0cc3e1cd344d
+10	1083	7777326763176442	CMakeFiles/videoeditor.dir/VideoEngine.cpp.o	30f85fc726bc2239
+1084	1785	7777326769847659	D:/Projects with IDE/Video_Editing_softwear/app/build/intermediates/cxx/Debug/z565b3y5/obj/arm64-v8a/libvideoeditor.so	e88699c2806bed56

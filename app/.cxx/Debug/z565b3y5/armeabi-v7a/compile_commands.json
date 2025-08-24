@@ -1,0 +1,22 @@
+[
+{
+  "directory": "D:/Projects with IDE/Video_Editing_softwear/app/.cxx/Debug/z565b3y5/armeabi-v7a",
+  "command": "C:\\Users\\admin\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Users/admin/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dvideoeditor_EXPORTS -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp\" -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp/include\" -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -Wall -Wextra -O3 -ffast-math -DANDROID_NDK -DDISABLE_FFMPEG -mfpu=neon -o CMakeFiles\\videoeditor.dir\\native-lib.cpp.o -c \"D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\native-lib.cpp\"",
+  "file": "D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\native-lib.cpp"
+},
+{
+  "directory": "D:/Projects with IDE/Video_Editing_softwear/app/.cxx/Debug/z565b3y5/armeabi-v7a",
+  "command": "C:\\Users\\admin\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Users/admin/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dvideoeditor_EXPORTS -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp\" -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp/include\" -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -Wall -Wextra -O3 -ffast-math -DANDROID_NDK -DDISABLE_FFMPEG -mfpu=neon -o CMakeFiles\\videoeditor.dir\\VideoEngine.cpp.o -c \"D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\VideoEngine.cpp\"",
+  "file": "D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\VideoEngine.cpp"
+},
+{
+  "directory": "D:/Projects with IDE/Video_Editing_softwear/app/.cxx/Debug/z565b3y5/armeabi-v7a",
+  "command": "C:\\Users\\admin\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Users/admin/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dvideoeditor_EXPORTS -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp\" -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp/include\" -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -Wall -Wextra -O3 -ffast-math -DANDROID_NDK -DDISABLE_FFMPEG -mfpu=neon -o CMakeFiles\\videoeditor.dir\\FFmpegDecoder.cpp.o -c \"D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\FFmpegDecoder.cpp\"",
+  "file": "D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\FFmpegDecoder.cpp"
+},
+{
+  "directory": "D:/Projects with IDE/Video_Editing_softwear/app/.cxx/Debug/z565b3y5/armeabi-v7a",
+  "command": "C:\\Users\\admin\\AppData\\Local\\Android\\Sdk\\ndk\\25.1.8937393\\toolchains\\llvm\\prebuilt\\windows-x86_64\\bin\\clang++.exe --target=armv7-none-linux-androideabi24 --sysroot=C:/Users/admin/AppData/Local/Android/Sdk/ndk/25.1.8937393/toolchains/llvm/prebuilt/windows-x86_64/sysroot -Dvideoeditor_EXPORTS -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp\" -I\"D:/Projects with IDE/Video_Editing_softwear/app/src/main/cpp/include\" -g -DANDROID -fdata-sections -ffunction-sections -funwind-tables -fstack-protector-strong -no-canonical-prefixes -D_FORTIFY_SOURCE=2 -march=armv7-a -mthumb -Wformat -Werror=format-security  -std=c++17 -fno-limit-debug-info  -fPIC -Wall -Wextra -O3 -ffast-math -DANDROID_NDK -DDISABLE_FFMPEG -mfpu=neon -o CMakeFiles\\videoeditor.dir\\OpenGLRenderer.cpp.o -c \"D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\OpenGLRenderer.cpp\"",
+  "file": "D:\\Projects with IDE\\Video_Editing_softwear\\app\\src\\main\\cpp\\OpenGLRenderer.cpp"
+}
+]
